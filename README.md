@@ -19,12 +19,15 @@ This repository contains projects developed using real-world datasets, focusing 
 
 ## Projects
 
-### 01 — E-commerce Growth Analytics
-Business analysis of a Brazilian e-commerce dataset, investigating sales performance, customer behavior, retention, operational efficiency, and growth opportunities.
+### 01 — Brazilian Beauty Market Intelligence
 
-**Technologies:** SQL, BigQuery, Python, Looker Studio, Statistics
+End-to-end market intelligence and analytics engineering project focused on the Brazilian beauty and cosmetics industry, integrating international trade and macroeconomic data to identify market trends, opportunities, and risks.
 
-_Status: In progress_
+**Technologies:** Python, SQL, BigQuery, dbt, Looker, LookML, Looker Studio, Statistics, AI & Automation.
+
+**Status:** In progress
+
+[View Project](./01-beauty-market-intelligence)
 
 ## About Me
 
