@@ -257,3 +257,5 @@ def main():
         logger.exception("Pipeline failed")
 
         raise
+
+Add pipeline execution entry point
