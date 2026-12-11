@@ -1,4 +1,3 @@
-:::writing{variant="document" id="81742"}
 # Data Ingestion
 
 This directory contains the reusable data ingestion pipeline for the Brazilian Beauty Market Intelligence project.
@@ -35,4 +34,3 @@ python ingestion/comex_ingestion.py
 The pipeline validates dataset completeness, null values, duplicate records, historical coverage, product codes and numeric metrics before loading.
 
 The full-refresh strategy requires a complete dataset for the configured historical period.
-:::
