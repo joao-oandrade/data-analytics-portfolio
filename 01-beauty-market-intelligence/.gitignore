@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Credentials
+credentials.json
+service_account.json
+service-account*.json
+
+# Local data
+data/raw/
+data/processed/
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+profiles.yml
