@@ -258,4 +258,5 @@ def main():
 
         raise
 
-Add pipeline execution entry point
+if __name__ == "__main__":
+    main()
